@@ -1,0 +1,4 @@
+“I built fact tables like Fact_Sales, Fact_Orders, and Fact_Shipments — 
+they store measurable events like revenue, quantity, and delivery status. 
+Then I paired them with dimension tables like Dim_Product, Dim_Customer, Dim_Date, and Dim_Location to add business context. 
+Together, they form a clean star schema that powers dashboards and reporting.” 
